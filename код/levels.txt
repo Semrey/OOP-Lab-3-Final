@@ -1,0 +1,51 @@
+3
+7 5
+.......
+..#....
+.,...,.
+....#..
+.......
+2
+1 2 1 Slow
+5 2 2 Burn Shield
+0 0
+2
+Enemy 6 4 1 Heal
+Ally 1 4 1 Teleportation
+
+8 6
+........
+..##....
+.,...,..
+....##..
+..,.....
+........
+3
+1 2 1 Overload
+5 2 2 Burn Slow
+2 4 1 EnergyCell
+0 5
+3
+Enemy 7 0 2 Heal
+Enemy 6 3 2 Teleportation
+Ally 2 5 1 Heal
+
+9 7
+.........
+.##...#..
+.,..,....
+...##....
+......#..
+..,....,.
+.........
+4
+1 2 1 Slow
+4 2 2 Burn Overload
+2 5 1 Shield
+7 5 1 Medkit
+0 6
+4
+Enemy 8 0 3 Heal
+Enemy 7 2 3 Teleportation
+Enemy 8 6 4 Heal
+Ally 2 6 2 Teleportation

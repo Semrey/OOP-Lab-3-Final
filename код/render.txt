@@ -1,0 +1,49 @@
+// Режим Сущность Символ Цвет. Space обозначает пробел.
+// Режим Highlight Цвет задаёт фон выделения.
+Standart Player @ Cyan
+Standart Ally A Green
+Standart Enemy X Yellow
+Standart Floor . Gray
+Standart RoughFloor : Gray
+Standart Wall # White
+Standart Status * Orange
+Standart RoughStatus + Orange
+Standart KnownWall % Gray
+Standart Hidden Space None
+Standart Highlight None
+
+Enemies Player @ Cyan
+Enemies Ally A Green
+Enemies Enemy ! White
+Enemies Floor _ Gray
+Enemies RoughFloor : Gray
+Enemies Wall # White
+Enemies Status * Orange
+Enemies RoughStatus + Orange
+Enemies KnownWall % Gray
+Enemies Hidden Space None
+Enemies Highlight Red
+
+Walls Player @ Cyan
+Walls Ally A Green
+Walls Enemy X Yellow
+Walls Floor . Gray
+Walls RoughFloor : Gray
+Walls Wall H White
+Walls Status * Orange
+Walls RoughStatus + Orange
+Walls KnownWall h Gray
+Walls Hidden Space None
+Walls Highlight Blue
+
+Statuses Player @ Cyan
+Statuses Ally A Green
+Statuses Enemy X Yellow
+Statuses Floor . Gray
+Statuses RoughFloor : Gray
+Statuses Wall # White
+Statuses Status ? Orange
+Statuses RoughStatus & Orange
+Statuses KnownWall % Gray
+Statuses Hidden Space None
+Statuses Highlight Cyan

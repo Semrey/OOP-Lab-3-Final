@@ -1,0 +1,14 @@
+MoveUp=w
+MoveDown=s
+MoveLeft=a
+MoveRight=d
+Ability1=1
+Ability2=2
+Ability3=3
+Ability4=4
+Inventory=i
+ChangeView=v
+EndTurn=e
+Exit=q
+Save=k
+Load=l
